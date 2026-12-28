@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Shresth-chaudhary1337/100days_DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Shresth-chaudhary1337/100days_DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shresth-chaudhary1337/100days_DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shresth-chaudhary1337/100days_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Union-Find
 |  |
 | ------- |
@@ -164,4 +165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1406-stone-game-iii](https://github.com/Shresth-chaudhary1337/100days_DSA/tree/master/1406-stone-game-iii) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shresth-chaudhary1337/100days_DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
